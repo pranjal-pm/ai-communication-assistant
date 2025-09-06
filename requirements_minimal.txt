@@ -1,0 +1,15 @@
+# Minimal requirements for AI Communication Assistant
+fastapi
+uvicorn
+python-multipart
+pydantic
+sqlalchemy
+python-dotenv
+requests
+transformers
+torch
+scikit-learn
+pandas
+numpy
+beautifulsoup4
+textblob
